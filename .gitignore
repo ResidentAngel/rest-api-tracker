@@ -18,7 +18,7 @@
 coverage.txt
 coverage.html
 
-# Зависимости, если когда-нибудь будете использовать go mod vendor
+# Зависимости
 /vendor/
 
 # Файлы IDE
